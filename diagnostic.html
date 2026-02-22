@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor - Diagnostic Test</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🇬🇧 English Tutor</h1>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="lessons.html" class="nav-link">Lessons</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="diagnostic-container">
+            <div id="start-screen" class="diagnostic-screen">
+                <h2>English Level Diagnostic Test</h2>
+                <p class="test-description">
+                    This test consists of 20 questions that will adapt to your level. 
+                    Answer correctly to get harder questions, or incorrectly to get easier ones.
+                    This helps us determine your current English proficiency.
+                </p>
+                <button class="btn btn-primary btn-large" id="start-diagnostic">Start Test</button>
+            </div>
+
+            <div id="test-screen" class="diagnostic-screen" style="display: none;">
+                <div class="test-header">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <div class="test-info">
+                        <span>Question <span id="question-number">1</span> of 20</span>
+                        <span class="difficulty-badge" id="difficulty-display">Level: 1</span>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <h3 id="question-text">Loading question...</h3>
+                    <div class="options-container" id="options-container">
+                        <!-- Options will be populated by JavaScript -->
+                    </div>
+                    <button class="btn btn-primary" id="submit-answer" disabled>Submit Answer</button>
+                </div>
+            </div>
+
+            <div id="results-screen" class="diagnostic-screen" style="display: none;">
+                <h2>Test Complete! 🎉</h2>
+                <div class="results-summary">
+                    <div class="result-card">
+                        <h3>Your English Level</h3>
+                        <div class="level-display" id="final-level">Beginner</div>
+                        <p id="level-description"></p>
+                    </div>
+                    <div class="result-card">
+                        <h3>Test Results</h3>
+                        <div class="result-stats">
+                            <div class="result-stat">
+                                <span class="stat-label">Questions Answered:</span>
+                                <span class="stat-value" id="questions-answered">20</span>
+                            </div>
+                            <div class="result-stat">
+                                <span class="stat-label">Average Difficulty:</span>
+                                <span class="stat-value" id="avg-difficulty">3.5</span>
+                            </div>
+                            <div class="result-stat">
+                                <span class="stat-label">Estimated Level:</span>
+                                <span class="stat-value" id="estimated-level">Intermediate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="results-actions">
+                    <a href="dashboard.html" class="btn btn-primary">Go to Dashboard</a>
+                    <a href="lessons.html" class="btn btn-secondary">Browse Lessons</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script src="diagnostic.js"></script>
+</body>
+</html>

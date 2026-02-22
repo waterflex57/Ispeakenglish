@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🇬🇧 English Tutor</h1>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                <a href="lessons.html" class="nav-link">Lessons</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="dashboard-header">
+            <h2>Welcome, <span id="user-name">User</span>!</h2>
+            <p class="welcome-message">Ready to improve your English skills today?</p>
+        </div>
+
+        <!-- Word of the Day -->
+        <div class="word-of-day-card">
+            <h3>📚 Word of the Day</h3>
+            <div class="word-display">
+                <h2 id="word-text">Loading...</h2>
+                <p class="pronunciation" id="word-pronunciation"></p>
+                <p class="definition" id="word-definition"></p>
+                <p class="example" id="word-example"></p>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <h3>Quick Actions</h3>
+            <div class="action-grid">
+                <a href="diagnostic.html" class="action-card">
+                    <div class="action-icon">🎯</div>
+                    <h4>Take Diagnostic</h4>
+                    <p>Assess your English level</p>
+                    <span id="diagnostic-status" class="status-badge">Not Started</span>
+                </a>
+                <a href="lessons.html" class="action-card">
+                    <div class="action-icon">📖</div>
+                    <h4>Browse Lessons</h4>
+                    <p>Explore available courses</p>
+                </a>
+                <a href="profile.html" class="action-card">
+                    <div class="action-icon">👤</div>
+                    <h4>View Profile</h4>
+                    <p>Check your progress</p>
+                </a>
+                <a href="#" id="ai-helper-btn" class="action-card">
+                    <div class="action-icon">🤖</div>
+                    <h4>AI Helper</h4>
+                    <p>Get instant English help</p>
+                </a>
+            </div>
+        </div>
+        
+        <!-- AI Helper Chatbot (initially hidden) -->
+        <div id="ai-helper-chat" class="ai-helper-container" style="display: none;">
+            <div class="ai-helper-header">
+                <h3>🤖 AI English Helper</h3>
+                <button id="close-ai-helper" class="close-btn">×</button>
+            </div>
+            <div id="ai-chat-messages" class="ai-chat-messages"></div>
+            <div class="ai-chat-input-container">
+                <input type="text" id="ai-chat-input" placeholder="Ask me anything about English..." class="ai-chat-input">
+                <button id="ai-chat-send" class="btn btn-primary">Send</button>
+            </div>
+        </div>
+
+        <!-- Progress Summary -->
+        <div class="progress-summary">
+            <h3>Your Progress</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="level-display">Beginner</div>
+                    <div class="stat-label">Current Level</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="lessons-completed">0</div>
+                    <div class="stat-label">Lessons Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="streak-days">0</div>
+                    <div class="stat-label">Day Streak</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script src="ai-helper.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor - Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🇬🇧 English Tutor</h1>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="lessons.html" class="nav-link">Lessons</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="profile.html" class="nav-link active">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="profile-header">
+            <h2>Your Profile</h2>
+        </div>
+
+        <div class="profile-content">
+            <div class="profile-card">
+                <div class="profile-avatar">👤</div>
+                <h3 id="profile-name">User Name</h3>
+                <p id="profile-email">user@example.com</p>
+            </div>
+
+            <div class="profile-stats">
+                <h3>Statistics</h3>
+                <div class="stats-list">
+                    <div class="stat-item">
+                        <span class="stat-label">English Level:</span>
+                        <span class="stat-value" id="profile-level">Beginner</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Diagnostic Score:</span>
+                        <span class="stat-value" id="profile-score">Not Taken</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Lessons Completed:</span>
+                        <span class="stat-value" id="profile-lessons">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Current Streak:</span>
+                        <span class="stat-value" id="profile-streak">0 days</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Joined:</span>
+                        <span class="stat-value" id="profile-joined">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-achievements">
+                <h3>Achievements</h3>
+                <div class="achievements-grid" id="achievements-list">
+                    <!-- Achievements will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

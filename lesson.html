@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor - Lesson</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🇬🇧 English Tutor</h1>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="lessons.html" class="nav-link">Lessons</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="lesson-container">
+            <div class="lesson-header-bar">
+                <button onclick="window.history.back()" class="btn btn-secondary">← Back</button>
+                <div class="lesson-progress-bar">
+                    <div class="lesson-progress-fill" id="lesson-progress"></div>
+                </div>
+            </div>
+
+            <div id="lesson-content">
+                <!-- Lesson content will be loaded here -->
+            </div>
+
+            <div class="lesson-navigation">
+                <button id="prev-section" class="btn btn-secondary" style="display: none;">Previous</button>
+                <button id="next-section" class="btn btn-primary">Next</button>
+                <button id="complete-lesson" class="btn btn-success" style="display: none;">Complete Lesson</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script src="lesson.js"></script>
+</body>
+</html>

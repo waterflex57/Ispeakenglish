@@ -1,0 +1,11 @@
+# Render Blueprint - deploy this repo as a Static Site
+# https://render.com/docs/blueprint-spec
+# Deploy: Dashboard → New → Blueprint → connect this repo → Deploy
+
+services:
+  - type: static
+    name: english-tutor
+    # No build step (plain HTML/CSS/JS)
+    buildCommand: ""
+    # Serve from repo root (index.html is here)
+    staticPublishPath: .

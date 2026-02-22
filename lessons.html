@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor - Lessons</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🇬🇧 English Tutor</h1>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="lessons.html" class="nav-link active">Lessons</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="lessons-header">
+            <h2>Available Lessons</h2>
+            <p>Choose a lesson to start learning English</p>
+        </div>
+
+        <div class="lessons-filters">
+            <button class="filter-btn active" data-level="all">All Levels</button>
+            <button class="filter-btn" data-level="beginner">Beginner</button>
+            <button class="filter-btn" data-level="intermediate">Intermediate</button>
+            <button class="filter-btn" data-level="advanced">Advanced</button>
+        </div>
+
+        <div class="lessons-grid" id="lessons-grid">
+            <!-- Lessons will be populated by JavaScript -->
+        </div>
+
+        <div id="no-lessons" style="display: none; text-align: center; padding: 2rem;">
+            <p>No lessons available for this level. Try another filter!</p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script src="lessons.js"></script>
+</body>
+</html>

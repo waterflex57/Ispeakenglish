@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor - Manage Courses</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🇬🇧 English Tutor</h1>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="lessons.html" class="nav-link">Lessons</a>
+                <a href="courses.html" class="nav-link active">Courses</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="#" id="logout-btn" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="courses-header">
+            <h2>Manage Your Courses</h2>
+            <p>Select which lessons you want to see in your Lessons page</p>
+        </div>
+
+        <div class="courses-controls">
+            <button class="btn btn-primary" id="select-all-btn">Select All</button>
+            <button class="btn btn-secondary" id="deselect-all-btn">Deselect All</button>
+            <button class="btn btn-success" id="save-courses-btn">Save Preferences</button>
+        </div>
+
+        <div class="courses-categories" id="courses-categories">
+            <!-- Courses will be organized by category and populated by JavaScript -->
+        </div>
+    </div>
+    <script src="lessons.js"></script>
+    <script src="app.js"></script>
+    <script src="courses.js"></script>
+</body>
+</html>
